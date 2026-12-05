@@ -20,7 +20,7 @@
   },
   "dct:modified": {
     "@type": "xsd:date",
-    "@value": "2026-12-04"
+    "@value": "2026-12-05"
   },
   "dct:accessRights": {
     "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC"
@@ -90,7 +90,7 @@
         "schema:Dataset"
       ],
       "dct:title": "Autonomous Science Agents - Researcher Index",
-      "schema:version": "2.5.0",
+      "schema:version": "2.5.1",
       "dcat:landingPage": {
         "@id": "https://michalie.github.io/autonomous-stem-agents-wiki/"
       },
@@ -157,10 +157,10 @@
     "@id": "https://michalie.github.io/"
   },
   "schema:numberOfItems": 3,
-  "schema:version": "2.6.0",
+  "schema:version": "2.6.1",
   "prov:wasGeneratedBy": {
     "@type": "prov:Activity",
-    "@id": "https://github.com/MichaLie/MichaLie.github.io/releases/tag/v2.6.0",
+    "@id": "https://github.com/MichaLie/MichaLie.github.io/releases/tag/v2.6.1",
     "dct:type": "Curated catalog release"
   },
   "dct:relation": [
