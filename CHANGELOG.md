@@ -2,6 +2,15 @@
 
 All notable public changes to this collection are documented here.
 
+## 2.6.0 — 2026-12-04
+
+- Synchronized the three v2.5.0 catalogs: Biological Foundation Models
+  538 → 601, Autonomous Science Agents 610 → 697, and Coding & Data Agents
+  78 → 80. Counts, versions, modification dates, distribution checksums,
+  visible cards, JSON-LD and sitemap agree with the canonical child files.
+- Rechecked every external link on the page (all 12 resolve).
+- Recorded the local refresh and link check in `evidence/`.
+
 ## 2.5.0 — 2026-11-06
 
 - Synchronized the three v2.4.0 catalogs: Biological Foundation Models
