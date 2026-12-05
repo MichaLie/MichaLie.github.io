@@ -7,6 +7,7 @@ All notable public changes to this collection are documented here.
 - Synchronized the Autonomous Science Agents 2.5.1 patch (three licence-API
   links removed; record count unchanged at 697). Counts, versions, dates and
   checksums agree with the canonical child files.
+- Set the immutable release reference after owner review and publication authorization.
 
 ## 2.6.0 — 2026-12-04
 
