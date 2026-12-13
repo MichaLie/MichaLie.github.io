@@ -32,6 +32,9 @@ CHILDREN = {
     ),
 }
 EXPECTED_RELATED_RESOURCES = {
+    "https://michalie.github.io/research-tool-navigator/",
+    "https://michalie.github.io/life-science-benchmarks/",
+    "https://michalie.github.io/agent-risk-atlas/",
     "https://karelberka.github.io/Alphafoldology/",
     "https://www.elixir-czech.cz/services",
     "https://bio.tools/",

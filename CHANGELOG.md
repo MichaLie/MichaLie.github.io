@@ -2,6 +2,22 @@
 
 All notable public changes to this collection are documented here.
 
+## 2.7.0 — 2026-12-13
+
+- Clarified that researchers can compare the privacy and deployment
+  requirements of individual coding and data tools.
+- Added a direct route to Research Tool Navigator for researchers starting
+  with a question. The guide explains how to compare tools in a coding agent
+  and when to include bio.tools or WorkflowHub.
+- Adopted the Field guide layout with Public Sans, illustrated index cards
+  and Navigator directly below the three indexes. The page uses a white
+  background and groups research needs and related resources in panels.
+- Added links to Life Science Benchmarks and Agent Risk Atlas, including
+  their repositories. Both guides and Navigator appear as related resources
+  in the catalog and JSON-LD.
+- The three indexes retain their record counts, versions and checksums.
+  The catalog and JSON-LD now point to the [v2.7.0 release](https://github.com/MichaLie/MichaLie.github.io/releases/tag/v2.7.0).
+
 ## 2.6.1 — 2026-12-05
 
 - Synchronized the Autonomous Science Agents 2.5.1 patch (three licence-API

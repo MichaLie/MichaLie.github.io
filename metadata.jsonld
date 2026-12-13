@@ -13,14 +13,14 @@
     "schema:CollectionPage"
   ],
   "dct:title": "AI for Science - Models, Agents & Tools for Researchers",
-  "dct:description": "Three curated indexes for finding biological foundation models, autonomous science agents, and privacy-aware coding and data tools.",
+  "dct:description": "Explore biological foundation models and autonomous science agents. Compare coding and data tools by data sensitivity, deployment options, capabilities and cost.",
   "dct:identifier": "https://michalie.github.io/#catalog",
   "dct:language": {
     "@id": "http://id.loc.gov/vocabulary/iso639-1/en"
   },
   "dct:modified": {
     "@type": "xsd:date",
-    "@value": "2026-12-05"
+    "@value": "2026-12-13"
   },
   "dct:accessRights": {
     "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC"
@@ -157,13 +157,22 @@
     "@id": "https://michalie.github.io/"
   },
   "schema:numberOfItems": 3,
-  "schema:version": "2.6.1",
+  "schema:version": "2.7.0",
   "prov:wasGeneratedBy": {
     "@type": "prov:Activity",
-    "@id": "https://github.com/MichaLie/MichaLie.github.io/releases/tag/v2.6.1",
+    "@id": "https://github.com/MichaLie/MichaLie.github.io/releases/tag/v2.7.0",
     "dct:type": "Curated catalog release"
   },
   "dct:relation": [
+    {
+      "@id": "https://michalie.github.io/research-tool-navigator/"
+    },
+    {
+      "@id": "https://michalie.github.io/life-science-benchmarks/"
+    },
+    {
+      "@id": "https://michalie.github.io/agent-risk-atlas/"
+    },
     {
       "@id": "https://karelberka.github.io/Alphafoldology/"
     },
@@ -175,12 +184,64 @@
     }
   ],
   "schema:relatedLink": [
+    "https://michalie.github.io/research-tool-navigator/",
+    "https://github.com/MichaLie/research-tool-navigator",
+    "https://michalie.github.io/life-science-benchmarks/",
+    "https://github.com/MichaLie/life-science-benchmarks",
+    "https://michalie.github.io/agent-risk-atlas/",
+    "https://github.com/MichaLie/agent-risk-atlas",
     "https://karelberka.github.io/Alphafoldology/",
     "https://github.com/KarelBerka/alphafoldology",
     "https://www.elixir-czech.cz/services",
     "https://bio.tools/"
   ],
   "schema:mentions": [
+    {
+      "@id": "https://michalie.github.io/research-tool-navigator/",
+      "@type": "schema:WebPage",
+      "schema:name": "Research Tool Navigator",
+      "schema:description": "Researchers use their coding agent to compare tools and workflows for a research question. They can also choose to check bio.tools and WorkflowHub.",
+      "schema:url": {
+        "@id": "https://michalie.github.io/research-tool-navigator/"
+      },
+      "schema:mainEntity": {
+        "@type": "schema:SoftwareSourceCode",
+        "schema:name": "Research Tool Navigator",
+        "schema:codeRepository": "https://github.com/MichaLie/research-tool-navigator"
+      }
+    },
+    {
+      "@id": "https://michalie.github.io/life-science-benchmarks/",
+      "@type": "schema:WebSite",
+      "schema:name": "Life Science Benchmarks",
+      "schema:description": "See what a benchmark measures and whether its data and scoring match your research question.",
+      "schema:url": {
+        "@id": "https://michalie.github.io/life-science-benchmarks/"
+      },
+      "schema:mainEntity": {
+        "@type": "schema:CreativeWork",
+        "schema:name": "Life Science Benchmarks project repository",
+        "schema:url": {
+          "@id": "https://github.com/MichaLie/life-science-benchmarks"
+        }
+      }
+    },
+    {
+      "@id": "https://michalie.github.io/agent-risk-atlas/",
+      "@type": "schema:WebSite",
+      "schema:name": "Agent Risk Atlas",
+      "schema:description": "See where AI agents can introduce errors and which checks can catch them during your research.",
+      "schema:url": {
+        "@id": "https://michalie.github.io/agent-risk-atlas/"
+      },
+      "schema:mainEntity": {
+        "@type": "schema:CreativeWork",
+        "schema:name": "Agent Risk Atlas project repository",
+        "schema:url": {
+          "@id": "https://github.com/MichaLie/agent-risk-atlas"
+        }
+      }
+    },
     {
       "@id": "https://www.elixir-czech.cz/",
       "@type": "schema:Organization",

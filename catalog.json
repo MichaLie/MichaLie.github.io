@@ -2,16 +2,16 @@
   "$schema": "catalog.schema.json",
   "id": "https://michalie.github.io/#catalog",
   "title": "AI for Science - Models, Agents & Tools for Researchers",
-  "description": "Three curated indexes for finding biological foundation models, autonomous science agents, and privacy-aware coding and data tools.",
-  "version": "2.6.1",
-  "date_modified": "2026-12-05",
+  "description": "Explore biological foundation models and autonomous science agents. Compare coding and data tools by data sensitivity, deployment options, capabilities and cost.",
+  "version": "2.7.0",
+  "date_modified": "2026-12-13",
   "language": "en",
   "access_rights": "public",
   "rights": "Portal catalog data, metadata, and original documentation are licensed under CC BY 4.0; portal maintenance code is MIT. Child-catalog external resources, logos, and trademarks retain their own terms. IMG CAS is affiliation only, not publisher or endorsement.",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "code_license": "https://spdx.org/licenses/MIT.html",
   "repository": "https://github.com/MichaLie/MichaLie.github.io",
-  "release_ref": "https://github.com/MichaLie/MichaLie.github.io/releases/tag/v2.6.1",
+  "release_ref": "https://github.com/MichaLie/MichaLie.github.io/releases/tag/v2.7.0",
   "creator": {
     "name": "Michaela Liegertová",
     "email": "michaela.liegertova@img.cas.cz",
@@ -71,10 +71,46 @@
       "data_distribution": "https://michalie.github.io/research-coding-agents-wiki/tools.json",
       "schema": "https://michalie.github.io/research-coding-agents-wiki/schema.json",
       "metadata": "https://michalie.github.io/research-coding-agents-wiki/metadata.jsonld",
-      "description": "Privacy-first coding and data-analysis agents organized around data sensitivity, deployment control, and research use."
+      "description": "Compare AI coding and data-analysis tools by data sensitivity, deployment options, capabilities and cost."
     }
   ],
   "related_resources": [
+    {
+      "id": "https://michalie.github.io/research-tool-navigator/",
+      "title": "Research Tool Navigator",
+      "relationship": "Guide to comparing tools across the three indexes and other sources",
+      "description": "Researchers use their coding agent to compare tools and workflows for a research question. They can also choose to check bio.tools and WorkflowHub.",
+      "landing_page": "https://michalie.github.io/research-tool-navigator/",
+      "source_repository": "https://github.com/MichaLie/research-tool-navigator",
+      "community": "ELIXIR-CZ",
+      "included_in_child_catalog": false,
+      "verified": "2026-12-13",
+      "access_note": "The public guide provides a starter prompt. The comparison runs in the researcher's coding agent. Describe the goal without sharing research data."
+    },
+    {
+      "id": "https://michalie.github.io/life-science-benchmarks/",
+      "title": "Life Science Benchmarks",
+      "relationship": "Guide to evaluating tools and interpreting benchmark results",
+      "description": "See what a benchmark measures and whether its data and scoring match your research question.",
+      "landing_page": "https://michalie.github.io/life-science-benchmarks/",
+      "source_repository": "https://github.com/MichaLie/life-science-benchmarks",
+      "community": "ELIXIR-CZ",
+      "included_in_child_catalog": false,
+      "verified": "2026-12-13",
+      "access_note": "Public guide and project index. The readings are a community preview."
+    },
+    {
+      "id": "https://michalie.github.io/agent-risk-atlas/",
+      "title": "Agent Risk Atlas",
+      "relationship": "Guide to reviewing risks in research with AI agents",
+      "description": "See where AI agents can introduce errors and which checks can catch them during your research.",
+      "landing_page": "https://michalie.github.io/agent-risk-atlas/",
+      "source_repository": "https://github.com/MichaLie/agent-risk-atlas",
+      "community": "ELIXIR-CZ",
+      "included_in_child_catalog": false,
+      "verified": "2026-12-13",
+      "access_note": "Public atlas with references and practical checks for research teams."
+    },
     {
       "id": "https://karelberka.github.io/Alphafoldology/",
       "title": "Alphafoldology",

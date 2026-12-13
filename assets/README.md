@@ -1,5 +1,17 @@
 # Branding asset provenance
 
+## Field guide layout
+
+The three illustrations in `models.svg`, `agents.svg` and `coding.svg` are original decorative drawings for the index cards. They depict a double helix, a network and a data series.
+
+The portal serves [Public Sans](https://github.com/google/fonts/tree/main/ofl/publicsans) locally. The unmodified variable font `public-sans.ttf` and [SIL Open Font License 1.1](public-sans-OFL.txt) came from the Google Fonts repository on 13 December 2026.
+
+## Research Tool Navigator
+
+The compass in `navigator.svg` is an unchanged copy of [Michaela Liegertová’s Research Tool Navigator mark](https://github.com/MichaLie/research-tool-navigator/blob/0d01f75fc12971d25a40578cc9eb26bfdc767d99/docs/mark.svg).
+It links the portal to the [Navigator guide](https://michalie.github.io/research-tool-navigator/).
+See the [source content licence](https://github.com/MichaLie/research-tool-navigator/blob/0d01f75fc12971d25a40578cc9eb26bfdc767d99/LICENSE-CONTENT.md).
+
 ## IMG
 
 - File: `img-logo-color-transparent.png`

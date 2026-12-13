@@ -4,6 +4,9 @@ A curated entry point to three researcher-oriented indexes of biological foundat
 
 **[Open the collection](https://michalie.github.io/)**
 
+**Not sure which tool to use?** Start with [Research Tool Navigator](https://michalie.github.io/research-tool-navigator/).
+Describe your goal to your coding agent without sharing your data. Compare options across all three indexes and, if you choose, bio.tools and WorkflowHub.
+
 ![AI for Science collection](assets/readme-preview.png)
 
 ## Explore the indexes
@@ -15,6 +18,11 @@ A curated entry point to three researcher-oriented indexes of biological foundat
 | AI Coding and Data Agents | Which tools fit my data sensitivity and operating constraints? | [Explore](https://michalie.github.io/research-coding-agents-wiki/) |
 
 Each index links to its papers, code, services, source catalog, schema, JSON-LD metadata, evidence, licences, and reproducible maintenance instructions.
+
+## Additional sources
+
+- [Life Science Benchmarks](https://michalie.github.io/life-science-benchmarks/) helps you judge how well a benchmark matches your research question. [GitHub repository](https://github.com/MichaLie/life-science-benchmarks)
+- [Agent Risk Atlas](https://michalie.github.io/agent-risk-atlas/) helps you identify where AI agents can introduce errors and choose checks for your workflow. [GitHub repository](https://github.com/MichaLie/agent-risk-atlas)
 
 ## FAIR-oriented access
 

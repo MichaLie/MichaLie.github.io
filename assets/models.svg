@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 110" preserveAspectRatio="xMidYMid slice"
+     fill="none" color="#18655b" stroke="currentColor">
+  <path d="M-4 51.12L0 55L4 58.88L8 62.7L12 66.43L16 70.01L20 73.39L24 76.53L28 79.39L32 81.93L36 84.12L40 85.93L44 87.34L48 88.33L52 88.88L56 88.99L60 88.65L64 87.88L68 86.67L72 85.06L76 83.05L80 80.67L84 77.97L88 74.96L92 71.69L96 68.2L100 64.54L104 60.76L108 56.9L112 53.02L116 49.16L120 45.38L124 41.72L128 38.24L132 34.97L136 31.97L140 29.27L144 26.9L148 24.9L152 23.3L156 22.1L160 21.34L164 21.01L168 21.13L172 21.69L176 22.69L180 24.1L184 25.92L188 28.12L192 30.67L196 33.54L200 36.68L204 40.07L208 43.65L212 47.38L216 51.21L220 55.09L224 58.96L228 62.79L232 66.51L236 70.08L240 73.46L244 76.6L248 79.45L252 81.98L256 84.17L260 85.97L264 87.37L268 88.34L272 88.88L276 88.98L280 88.64L284 87.85L288 86.64L292 85.02L296 83L300 80.62L304 77.9L308 74.89L312 71.61L316 68.12L320 64.46L324 60.67L328 56.81L332 52.93L336 49.07L340 45.29L344 41.64L348 38.16L352 34.9L356 31.91L360 29.21L364 26.85L368 24.86L372 23.26L376 22.08L380 21.33L384 21.01L388 21.14L392 21.71L396 22.71L400 24.14L404 25.97" stroke-width="2.4"/>
+  <path d="M-4 58.88L0 55L4 51.12L8 47.3L12 43.57L16 39.99L20 36.61L24 33.47L28 30.61L32 28.07L36 25.88L40 24.07L44 22.66L48 21.67L52 21.12L56 21.01L60 21.35L64 22.12L68 23.33L72 24.94L76 26.95L80 29.33L84 32.03L88 35.04L92 38.31L96 41.8L100 45.46L104 49.24L108 53.1L112 56.98L116 60.84L120 64.62L124 68.28L128 71.76L132 75.03L136 78.03L140 80.73L144 83.1L148 85.1L152 86.7L156 87.9L160 88.66L164 88.99L168 88.87L172 88.31L176 87.31L180 85.9L184 84.08L188 81.88L192 79.33L196 76.46L200 73.32L204 69.93L208 66.35L212 62.62L216 58.79L220 54.91L224 51.04L228 47.21L232 43.49L236 39.92L240 36.54L244 33.4L248 30.55L252 28.02L256 25.83L260 24.03L264 22.63L268 21.66L272 21.12L276 21.02L280 21.36L284 22.15L288 23.36L292 24.98L296 27L300 29.38L304 32.1L308 35.11L312 38.39L316 41.88L320 45.54L324 49.33L328 53.19L332 57.07L336 60.93L340 64.71L344 68.36L348 71.84L352 75.1L356 78.09L360 80.79L364 83.15L368 85.14L372 86.74L376 87.92L380 88.67L384 88.99L388 88.86L392 88.29L396 87.29L400 85.86L404 84.03" stroke-width="2.4"/>
+  <path d="M0 55L0 55" opacity=".49"/><circle cx="0" cy="55" r="2" fill="currentColor" stroke="none"/>
+  <path d="M8 47.3L8 62.7" opacity=".49"/><circle cx="8" cy="62.7" r="2" fill="currentColor" stroke="none"/>
+  <path d="M16 39.99L16 70.01" opacity=".49"/><circle cx="16" cy="70.01" r="2" fill="currentColor" stroke="none"/>
+  <path d="M24 33.47L24 76.53" opacity=".49"/><circle cx="24" cy="76.53" r="2" fill="currentColor" stroke="none"/>
+  <path d="M32 28.07L32 81.93" opacity=".49"/><circle cx="32" cy="81.93" r="2" fill="currentColor" stroke="none"/>
+  <path d="M40 24.07L40 85.93" opacity=".49"/><circle cx="40" cy="85.93" r="2" fill="currentColor" stroke="none"/>
+  <path d="M48 21.67L48 88.33" opacity=".49"/><circle cx="48" cy="88.33" r="2" fill="currentColor" stroke="none"/>
+  <path d="M56 21.01L56 88.99" opacity=".49"/><circle cx="56" cy="88.99" r="2" fill="currentColor" stroke="none"/>
+  <path d="M64 22.12L64 87.88" opacity=".49"/><circle cx="64" cy="87.88" r="2" fill="currentColor" stroke="none"/>
+  <path d="M72 24.94L72 85.06" opacity=".49"/><circle cx="72" cy="85.06" r="2" fill="currentColor" stroke="none"/>
+  <path d="M80 29.33L80 80.67" opacity=".49"/><circle cx="80" cy="80.67" r="2" fill="currentColor" stroke="none"/>
+  <path d="M88 35.04L88 74.96" opacity=".49"/><circle cx="88" cy="74.96" r="2" fill="currentColor" stroke="none"/>
+  <path d="M96 41.8L96 68.2" opacity=".49"/><circle cx="96" cy="68.2" r="2" fill="currentColor" stroke="none"/>
+  <path d="M104 49.24L104 60.76" opacity=".49"/><circle cx="104" cy="60.76" r="2" fill="currentColor" stroke="none"/>
+  <path d="M112 56.98L112 53.02" opacity=".49"/><circle cx="112" cy="53.02" r="2" fill="currentColor" stroke="none"/>
+  <path d="M120 64.62L120 45.38" opacity=".49"/><circle cx="120" cy="45.38" r="2" fill="currentColor" stroke="none"/>
+  <path d="M128 71.76L128 38.24" opacity=".49"/><circle cx="128" cy="38.24" r="2" fill="currentColor" stroke="none"/>
+  <path d="M136 78.03L136 31.97" opacity=".49"/><circle cx="136" cy="31.97" r="2" fill="currentColor" stroke="none"/>
+  <path d="M144 83.1L144 26.9" opacity=".49"/><circle cx="144" cy="26.9" r="2" fill="currentColor" stroke="none"/>
+  <path d="M152 86.7L152 23.3" opacity=".49"/><circle cx="152" cy="23.3" r="2" fill="currentColor" stroke="none"/>
+  <path d="M160 88.66L160 21.34" opacity=".49"/><circle cx="160" cy="21.34" r="2" fill="currentColor" stroke="none"/>
+  <path d="M168 88.87L168 21.13" opacity=".49"/><circle cx="168" cy="21.13" r="2" fill="currentColor" stroke="none"/>
+  <path d="M176 87.31L176 22.69" opacity=".49"/><circle cx="176" cy="22.69" r="2" fill="currentColor" stroke="none"/>
+  <path d="M184 84.08L184 25.92" opacity=".49"/><circle cx="184" cy="25.92" r="2" fill="currentColor" stroke="none"/>
+  <path d="M192 79.33L192 30.67" opacity=".49"/><circle cx="192" cy="30.67" r="2" fill="currentColor" stroke="none"/>
+  <path d="M200 73.32L200 36.68" opacity=".49"/><circle cx="200" cy="36.68" r="2" fill="currentColor" stroke="none"/>
+  <path d="M208 66.35L208 43.65" opacity=".49"/><circle cx="208" cy="43.65" r="2" fill="currentColor" stroke="none"/>
+  <path d="M216 58.79L216 51.21" opacity=".49"/><circle cx="216" cy="51.21" r="2" fill="currentColor" stroke="none"/>
+  <path d="M224 51.04L224 58.96" opacity=".49"/><circle cx="224" cy="58.96" r="2" fill="currentColor" stroke="none"/>
+  <path d="M232 43.49L232 66.51" opacity=".49"/><circle cx="232" cy="66.51" r="2" fill="currentColor" stroke="none"/>
+  <path d="M240 36.54L240 73.46" opacity=".49"/><circle cx="240" cy="73.46" r="2" fill="currentColor" stroke="none"/>
+  <path d="M248 30.55L248 79.45" opacity=".49"/><circle cx="248" cy="79.45" r="2" fill="currentColor" stroke="none"/>
+  <path d="M256 25.83L256 84.17" opacity=".49"/><circle cx="256" cy="84.17" r="2" fill="currentColor" stroke="none"/>
+  <path d="M264 22.63L264 87.37" opacity=".49"/><circle cx="264" cy="87.37" r="2" fill="currentColor" stroke="none"/>
+  <path d="M272 21.12L272 88.88" opacity=".49"/><circle cx="272" cy="88.88" r="2" fill="currentColor" stroke="none"/>
+  <path d="M280 21.36L280 88.64" opacity=".49"/><circle cx="280" cy="88.64" r="2" fill="currentColor" stroke="none"/>
+  <path d="M288 23.36L288 86.64" opacity=".49"/><circle cx="288" cy="86.64" r="2" fill="currentColor" stroke="none"/>
+  <path d="M296 27L296 83" opacity=".49"/><circle cx="296" cy="83" r="2" fill="currentColor" stroke="none"/>
+  <path d="M304 32.1L304 77.9" opacity=".49"/><circle cx="304" cy="77.9" r="2" fill="currentColor" stroke="none"/>
+  <path d="M312 38.39L312 71.61" opacity=".49"/><circle cx="312" cy="71.61" r="2" fill="currentColor" stroke="none"/>
+  <path d="M320 45.54L320 64.46" opacity=".49"/><circle cx="320" cy="64.46" r="2" fill="currentColor" stroke="none"/>
+  <path d="M328 53.19L328 56.81" opacity=".49"/><circle cx="328" cy="56.81" r="2" fill="currentColor" stroke="none"/>
+  <path d="M336 60.93L336 49.07" opacity=".49"/><circle cx="336" cy="49.07" r="2" fill="currentColor" stroke="none"/>
+  <path d="M344 68.36L344 41.64" opacity=".49"/><circle cx="344" cy="41.64" r="2" fill="currentColor" stroke="none"/>
+  <path d="M352 75.1L352 34.9" opacity=".49"/><circle cx="352" cy="34.9" r="2" fill="currentColor" stroke="none"/>
+  <path d="M360 80.79L360 29.21" opacity=".49"/><circle cx="360" cy="29.21" r="2" fill="currentColor" stroke="none"/>
+  <path d="M368 85.14L368 24.86" opacity=".49"/><circle cx="368" cy="24.86" r="2" fill="currentColor" stroke="none"/>
+  <path d="M376 87.92L376 22.08" opacity=".49"/><circle cx="376" cy="22.08" r="2" fill="currentColor" stroke="none"/>
+  <path d="M384 88.99L384 21.01" opacity=".49"/><circle cx="384" cy="21.01" r="2" fill="currentColor" stroke="none"/>
+  <path d="M392 88.29L392 21.71" opacity=".49"/><circle cx="392" cy="21.71" r="2" fill="currentColor" stroke="none"/>
+  <path d="M400 85.86L400 24.14" opacity=".49"/><circle cx="400" cy="24.14" r="2" fill="currentColor" stroke="none"/>
+</svg>

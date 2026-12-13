@@ -62,6 +62,50 @@ class PortalSynchronizationTests(unittest.TestCase):
         self.assertEqual(code, 0, output)
         self.assertIn("SOURCE: lock:", output)
 
+    def test_navigator_stays_a_guide_after_catalog_sync(self):
+        self.install_children()
+        sync("99.1.0", "2026-12-13")
+        url = "https://michalie.github.io/research-tool-navigator/"
+        catalog = json.loads((self.root / "catalog.json").read_text())
+        self.assertEqual(len(catalog["catalogs"]), 3)
+        self.assertNotIn(url, {item["id"] for item in catalog["catalogs"]})
+        related = {item["id"]: item for item in catalog["related_resources"]}
+        self.assertIs(related[url]["included_in_child_catalog"], False)
+        html = (self.root / "index.html").read_text()
+        guide = html.index(f'href="{url}"')
+        self.assertLess(html.rindex('<a class="card"'), guide)
+        self.assertLess(guide, html.index('<section class="byneed"'))
+        self.assertTrue((self.root / "assets/navigator.svg").is_file())
+        code, output = self.validate()
+        self.assertEqual(code, 0, output)
+
+    def test_coding_card_uses_the_catalog_comparison_criteria(self):
+        catalog = json.loads((self.root / "catalog.json").read_text())
+        url = "https://michalie.github.io/research-coding-agents-wiki/"
+        entry = next(item for item in catalog["catalogs"] if item["id"] == url)
+        html = (self.root / "index.html").read_text()
+        card = next(m[3] for m in portal.CARD_PATTERN.finditer(html) if m[2] == url)
+        self.assertIn(entry["description"], card)
+        self.assertNotIn("privacy-first", card.lower())
+
+    def test_additional_sources_link_to_each_guide_and_repository_after_sync(self):
+        self.install_children()
+        sync("99.1.0", "2026-12-13")
+        html = (self.root / "index.html").read_text()
+        section = html.split('<section id="resources"', 1)[1].split('</section>', 1)[0]
+        catalog = json.loads((self.root / "catalog.json").read_text())
+        related = {item["id"]: item for item in catalog["related_resources"]}
+        metadata = json.loads((self.root / "metadata.jsonld").read_text())
+        links = []
+        for project in ("life-science-benchmarks", "agent-risk-atlas"):
+            guide = f"https://michalie.github.io/{project}/"
+            repo = f"https://github.com/MichaLie/{project}"
+            self.assertEqual(related[guide]["source_repository"], repo)
+            self.assertIs(related[guide]["included_in_child_catalog"], False)
+            self.assertIn(repo, metadata["schema:relatedLink"])
+            links.extend([guide, repo])
+        self.assertEqual([link.split('"')[0] for link in section.split('href="')[1:]], links)
+
     def test_sibling_checkout_is_checked_and_preferred(self):
         self.install_children()
         relative_path = next(iter(portal.CHILDREN.values()))[0]
