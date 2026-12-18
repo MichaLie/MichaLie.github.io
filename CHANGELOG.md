@@ -13,6 +13,7 @@ All notable public changes to this collection are documented here.
   `index.html` (`<head>` and footer), `sitemap.xml`, `README.md`, and
   `validate_portal.py`, directing AI agents to read each child index's
   `llms.txt` before fetching the >1 MB catalog JSON distributions.
+- Set the immutable release reference after owner review and publication authorization.
 
 ## 2.7.0 — 2026-12-13
 
