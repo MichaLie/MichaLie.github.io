@@ -1,6 +1,6 @@
 {
   "lock_version": 1,
-  "generated": "2026-12-13",
+  "generated": "2026-12-18",
   "catalogs": [
     {
       "id": "https://michalie.github.io/bio-foundation-models-wiki/",
@@ -12,19 +12,19 @@
     },
     {
       "id": "https://michalie.github.io/autonomous-stem-agents-wiki/",
-      "version": "2.5.1",
-      "updated": "2026-12-05",
+      "version": "2.5.2",
+      "updated": "2026-12-18",
       "record_count": 697,
       "data_distribution": "https://michalie.github.io/autonomous-stem-agents-wiki/agents_final.json",
-      "sha256": "4e87269656e6a120a39b2ed263c70058e95f2401e1304459a82ae2a3fc73b196"
+      "sha256": "620bcdef552cb65686cfc343ff122a146a8a32794244c34adfb42c4bafdc742a"
     },
     {
       "id": "https://michalie.github.io/research-coding-agents-wiki/",
-      "version": "2.5.0",
-      "updated": "2026-12-04",
+      "version": "2.5.1",
+      "updated": "2026-12-18",
       "record_count": 80,
       "data_distribution": "https://michalie.github.io/research-coding-agents-wiki/tools.json",
-      "sha256": "c5aaf2f0f9c0eb6bdfe0fc1d122d1243ec7544d30891584d9b6c4fc968da1741"
+      "sha256": "72ae03b3b633f19697c5d19ebbef9046a405d09406149f203be5b6346bed71bc"
     }
   ]
 }

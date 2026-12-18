@@ -97,6 +97,8 @@ def sync(version: str, modified: str) -> dict:
         raise ValueError("expected one embedded metadata block")
 
     sitemap_rows = [("https://michalie.github.io/", modified)]
+    if (root / "llms.txt").is_file():
+        sitemap_rows.append(("https://michalie.github.io/llms.txt", modified))
     sitemap_rows.extend((entry["id"], entry["updated"]) for entry in locked)
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     sitemap += "".join(f"  <url><loc>{escape(url)}</loc><lastmod>{updated}</lastmod></url>\n" for url, updated in sitemap_rows)

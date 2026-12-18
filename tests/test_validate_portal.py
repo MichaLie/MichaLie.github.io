@@ -220,6 +220,21 @@ class PortalSynchronizationTests(unittest.TestCase):
                     sync("99.1.0", "2026-09-11")
                 self.assertEqual(before, {name: (self.root / name).read_bytes() for name in names})
 
+    def test_llms_txt_is_wired_and_preserved_by_sync(self):
+        self.install_children()
+        sync("99.1.0", "2026-12-18")
+        html = (self.root / "index.html").read_text()
+        sitemap = (self.root / "sitemap.xml").read_text()
+        self.assertIn('rel="alternate" type="text/plain" href="llms.txt"', html)
+        self.assertIn('<a href="llms.txt">AI reading guide</a>', html)
+        self.assertIn("<loc>https://michalie.github.io/llms.txt</loc><lastmod>2026-12-18</lastmod>", sitemap)
+        code, output = self.validate()
+        self.assertEqual(code, 0, output)
+        (self.root / "llms.txt").unlink()
+        code, output = self.validate()
+        self.assertEqual(code, 1, output)
+        self.assertIn("missing portal artifact: llms.txt", output)
+
 
 if __name__ == "__main__":
     unittest.main()

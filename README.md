@@ -31,6 +31,7 @@ The collection supports findability, accessibility, interoperability, and reuse 
 - [Collection catalog](https://michalie.github.io/catalog.json)
 - [Collection JSON Schema](https://michalie.github.io/catalog.schema.json)
 - [Collection JSON-LD metadata](https://michalie.github.io/metadata.jsonld)
+- [AI reading guide (`llms.txt`)](https://michalie.github.io/llms.txt)
 - [Versioned child-catalog lock](child_catalogs.lock.json)
 - [Maintenance and release protocol](PORTAL_MAINTENANCE.md)
 
