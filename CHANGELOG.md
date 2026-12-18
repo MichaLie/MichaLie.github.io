@@ -2,6 +2,19 @@
 
 All notable public changes to this collection are documented here.
 
+## 2.7.1 — 2026-12-18
+
+- Synchronized the Coding & Data Agents `v2.5.1` (2026-12-18) and Autonomous
+  Science Agents `v2.5.2` (2026-12-18) link-audit patches while retaining
+  Biological Foundation Models `v2.5.0` (2026-12-04). Record counts remain
+  601, 697, and 80; versions, dates, distribution checksums, visible cards,
+  JSON-LD, and sitemap agree with the canonical child files.
+- Added a portal root AI reading guide (`llms.txt`) and linked it from
+  `index.html` (`<head>` and footer), `sitemap.xml`, `README.md`, and
+  `validate_portal.py`, directing AI agents to read each child index's
+  `llms.txt` before fetching the >1 MB catalog JSON distributions.
+- Set the immutable release reference after owner review and publication authorization.
+
 ## 2.7.0 — 2026-12-13
 
 - Clarified that researchers can compare the privacy and deployment

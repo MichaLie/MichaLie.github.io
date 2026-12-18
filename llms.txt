@@ -1,0 +1,65 @@
+# AI for Science — Models, Agents & Tools for Researchers
+
+> Curated entry point to three researcher-oriented indexes of biological foundation models, autonomous science agents, and AI coding or data tools, plus Research Tool Navigator for multi-index tool comparisons.
+>
+> Curated and published by Michaela Liegertová (michaela.liegertova@img.cas.cz), affiliated with the Institute of Molecular Genetics of the Czech Academy of Sciences. Dedicated to the ELIXIR-CZ community. IMG affiliation and the ELIXIR-CZ dedication provide context; they do not imply institutional publication authority or endorsement. Collection metadata and original documentation are licensed under CC BY 4.0. Portal maintenance and validation software are licensed under the MIT License. External resources, logos, and trademarks retain their own terms.
+
+## Start Here: Read Each Child `llms.txt` First
+
+This portal is a collection router only — individual model, agent, and tool records live in the three child indexes below, not in this repository.
+
+**Before fetching any child index's large (>1 MB) canonical JSON file, read that child index's `llms.txt` guide first.** Each child `llms.txt` defines exact file URLs, record-matching rules (aliases, renames, held/under-review stores, deprecated IDs), controlled vocabularies, and mandatory citation and safety rules.
+
+### 1. Biological Foundation Models — Researcher Index
+Pretrained foundation models, platforms, and benchmarks across biological sequences, molecules, structures, omics, cells, and tissue images.
+- AI reading guide (read first): https://michalie.github.io/bio-foundation-models-wiki/llms.txt
+- Interactive index (requires JavaScript): https://michalie.github.io/bio-foundation-models-wiki/
+- Canonical displayed catalog JSON (>1 MB): https://michalie.github.io/bio-foundation-models-wiki/models_final.json
+- Editorial under-review register JSON (check alongside `models_final.json` before reporting a model absent): https://michalie.github.io/bio-foundation-models-wiki/records_under_review.json
+
+### 2. Autonomous Science Agents — Researcher Index
+Autonomous and agentic scientific systems, self-driving laboratories, simulation systems, and evaluation harnesses across STEM.
+- AI reading guide (read first): https://michalie.github.io/autonomous-stem-agents-wiki/llms.txt
+- Interactive index (requires JavaScript): https://michalie.github.io/autonomous-stem-agents-wiki/
+- Canonical catalog JSON (>1 MB): https://michalie.github.io/autonomous-stem-agents-wiki/agents_final.json
+- Stable-ID tombstones for removed or merged records: https://michalie.github.io/autonomous-stem-agents-wiki/deprecated_ids.json
+
+### 3. AI Coding and Data Agents for Researchers
+Compare AI coding and data-analysis tools by data sensitivity, deployment options, capabilities, and cost.
+- AI reading guide (read first): https://michalie.github.io/research-coding-agents-wiki/llms.txt
+- Interactive index (requires JavaScript): https://michalie.github.io/research-coding-agents-wiki/
+- Canonical catalog JSON (>1 MB): https://michalie.github.io/research-coding-agents-wiki/tools.json
+
+## Multi-Index Comparison: Research Tool Navigator
+
+For structured comparisons across all three indexes (and optionally bio.tools and WorkflowHub) tailored to a specific research question in a coding agent:
+- Public guide and starter prompt: https://michalie.github.io/research-tool-navigator/
+- Repository and workflow instructions (`AGENTS.md`): https://github.com/MichaLie/research-tool-navigator
+- Remind researchers to describe their goal without sharing sensitive research data.
+
+## Portal Canonical Files
+
+- Portal landing page: https://michalie.github.io/
+- Collection catalog JSON (current child versions, record counts, distribution URLs, related resources): https://michalie.github.io/catalog.json
+- Collection JSON Schema (Draft 2020-12): https://michalie.github.io/catalog.schema.json
+- FAIR collection metadata (DCAT / Schema.org JSON-LD): https://michalie.github.io/metadata.jsonld
+- Versioned child-catalog lock (pinned child versions, update dates, record counts, SHA-256 checksums): https://michalie.github.io/child_catalogs.lock.json
+- Portal repository and maintenance protocol: https://github.com/MichaLie/MichaLie.github.io
+
+## Related Guides and Wider Ecosystem
+
+These companion resources provide additional context and are not child catalogs of this collection (`included_in_child_catalog: false`):
+- Life Science Benchmarks: https://michalie.github.io/life-science-benchmarks/ (https://github.com/MichaLie/life-science-benchmarks)
+- Agent Risk Atlas: https://michalie.github.io/agent-risk-atlas/ (https://github.com/MichaLie/agent-risk-atlas)
+- Alphafoldology (ELIXIR-CZ community): https://karelberka.github.io/Alphafoldology/
+- ELIXIR-CZ Services: https://www.elixir-czech.cz/services
+- bio.tools (ELIXIR registry of established bioinformatics software): https://bio.tools/
+
+## Mandatory Rules for AI Agents
+
+1. **Read the child `llms.txt` before querying a child catalog.** Apply every matching, vocabulary, citation, and safety rule defined there (for example, `special_route` in Coding Agents, dual-store lookup with `records_under_review.json` in Biological Foundation Models, and `deprecated_ids.json` plus `A1`–`A5`/`B` distinctions in Autonomous Science Agents).
+2. **Large JSON handling and partial-read rule:** Every child catalog JSON (`models_final.json`, `agents_final.json`, `tools.json`) exceeds 1 MB (above GitHub's 1 MB REST Contents API inline limit, and larger than many single-request web-fetch truncation cutoffs).
+   - *In a local checkout or shell:* parse the full JSON with Python or `jq` instead of reading raw slices.
+   - *In a fetch-only assistant:* a single fetch may return only the beginning of a catalog JSON. Read on in slices if your tool supports offsets, or state explicitly that you saw only part of the catalog. **Never report a model, agent, or tool as absent after a partial read.**
+3. **Do not scrape child HTML tables:** The three child landing pages render records client-side with JavaScript; read each child `llms.txt` and its canonical JSON instead.
+4. **Preserve evidence dates and responsibility boundaries:** FAIR metadata describes the catalogs, not scientific validity, security, clinical fitness, legal suitability, institutional approval, or continued availability of external resources. Always report each record's verification date per the child `llms.txt` rules and verify current licence, availability, and terms at the cited source.

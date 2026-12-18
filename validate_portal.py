@@ -241,9 +241,19 @@ def main(release: bool = False, remote: bool = False) -> int:
         if not landing_page or html.count(f'href="{landing_page}"') < 2:
             errors.append(f"index.html must route both card and need link to canonical child: {landing_page}")
 
-    for href in ("catalog.json", "metadata.jsonld", "catalog.schema.json", "child_catalogs.lock.json", "LICENSE-CONTENT.md", "LICENSE-CODE", "assets/elixir-cz-logo.svg", "assets/img-logo-color-transparent.png"):
+    for href in ("catalog.json", "metadata.jsonld", "catalog.schema.json", "child_catalogs.lock.json", "llms.txt", "LICENSE-CONTENT.md", "LICENSE-CODE", "assets/elixir-cz-logo.svg", "assets/img-logo-color-transparent.png"):
         if not (ROOT / href).is_file():
             errors.append(f"missing portal artifact: {href}")
+    llms_path = ROOT / "llms.txt"
+    if llms_path.is_file() and not llms_path.read_text(encoding="utf-8").strip():
+        errors.append("portal artifact llms.txt is empty")
+    if 'rel="alternate" type="text/plain" href="llms.txt"' not in html:
+        errors.append("index.html head omits alternate link to llms.txt")
+    if '<a href="llms.txt">' not in html:
+        errors.append("index.html footer omits visible link to llms.txt")
+    sitemap_path = ROOT / "sitemap.xml"
+    if not sitemap_path.is_file() or "<loc>https://michalie.github.io/llms.txt</loc>" not in sitemap_path.read_text(encoding="utf-8"):
+        errors.append("sitemap.xml omits https://michalie.github.io/llms.txt")
 
     if "preview" in catalog.get("version", "").casefold() or "-rc" in catalog.get("version", "").casefold():
         message = "portal version remains a preview/release candidate"
