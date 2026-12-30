@@ -211,3 +211,29 @@ footer { padding-bottom: 50px; }
   nav { font-size: 13px; }
   .credit .contact { font-size: .9rem; overflow-wrap: anywhere; }
 }
+
+#find {
+  display:grid;
+  grid-template-columns: minmax(0, 1fr) minmax(14rem, 19rem);
+  gap:1.75rem;
+  padding:1.6rem 2rem;
+  margin-bottom:1.75rem;
+  background:#edf6f2;
+  border:1px solid #c5dbd1;
+  border-radius:14px;
+  align-items:center;
+}
+#find h2{font-size:clamp(1.45rem,2.7vw,2rem); margin:.28rem 0 .45rem}
+#find p{max-width:65ch; color:#304f49; text-wrap:pretty;}
+#find .start{display:grid; align-items:start; gap:.55rem; text-align:center}
+#open-finder {padding:.79rem .92rem; color:white; background:#0f6057; border-radius:.5rem; font-weight:650;}
+#open-finder:hover{background:#154c45}
+#open-finder[aria-disabled=true]{background:#556e68; color:#fff;}
+#finder-status {color:#35504b; font-size:.86rem; line-height:1.35;}
+#find[data-ready=no]{background:#f8f6f0; border-color:#d6cdb9;}
+@media (max-width: 760px) {
+  #find{grid-template-columns:1fr; gap:1rem; padding:1.15rem; margin-bottom:1.2rem;}
+  #find p{font-size:.96rem;}
+  #open-finder{font-size:.97rem;}
+}
+@media print{#find{display:none}}
