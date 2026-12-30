@@ -35,7 +35,7 @@
   },
   "dct:modified": {
     "@type": "xsd:date",
-    "@value": "2026-12-18"
+    "@value": "2026-12-30"
   },
   "dct:accessRights": {
     "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC"
@@ -92,11 +92,11 @@
         "schema:Dataset"
       ],
       "dct:title": "Biological Foundation Models - Researcher Index",
-      "schema:version": "2.5.0",
+      "schema:version": "2.6.0",
       "dcat:landingPage": {
         "@id": "https://michalie.github.io/bio-foundation-models-wiki/"
       },
-      "schema:numberOfItems": 601
+      "schema:numberOfItems": 624
     },
     {
       "@id": "https://michalie.github.io/autonomous-stem-agents-wiki/",
@@ -105,11 +105,11 @@
         "schema:Dataset"
       ],
       "dct:title": "Autonomous Science Agents - Researcher Index",
-      "schema:version": "2.5.2",
+      "schema:version": "2.6.0",
       "dcat:landingPage": {
         "@id": "https://michalie.github.io/autonomous-stem-agents-wiki/"
       },
-      "schema:numberOfItems": 697
+      "schema:numberOfItems": 741
     },
     {
       "@id": "https://michalie.github.io/research-coding-agents-wiki/",
@@ -118,11 +118,11 @@
         "schema:Dataset"
       ],
       "dct:title": "AI Coding and Data Agents for Researchers",
-      "schema:version": "2.5.1",
+      "schema:version": "2.6.0",
       "dcat:landingPage": {
         "@id": "https://michalie.github.io/research-coding-agents-wiki/"
       },
-      "schema:numberOfItems": 80
+      "schema:numberOfItems": 82
     }
   ],
   "dcat:distribution": [
@@ -172,10 +172,10 @@
     "@id": "https://michalie.github.io/"
   },
   "schema:numberOfItems": 3,
-  "schema:version": "2.7.1",
+  "schema:version": "2.8.0",
   "prov:wasGeneratedBy": {
     "@type": "prov:Activity",
-    "@id": "https://github.com/MichaLie/MichaLie.github.io/releases/tag/v2.7.1",
+    "@id": "https://github.com/MichaLie/MichaLie.github.io/releases/tag/v2.8.0",
     "dct:type": "Curated catalog release"
   },
   "dct:relation": [
@@ -323,6 +323,7 @@
     <header>
       <div class="bar">
         <nav aria-label="On this page">
+          <a href="#find">Search</a>
           <a href="#indexes">Indexes</a>
           <a href="#navigator">Navigator</a>
           <a href="#by-need">By need</a>
@@ -343,6 +344,20 @@
     </header>
 
     <main id="main">
+      <section id="find" aria-labelledby="finder-title" data-lock="27c866763e4502ebfde77e39ec643273bd0710d9d95daa0af267d47a4246c7ae" data-asset="8b72971b0167bc3d5eee9d4b41b6af2268299e05a7181553abfab5988e8b189b" data-release="research-tool-navigator/search/8b72971b0167bc3d5eee9d4b41b6af2268299e05a7181553abfab5988e8b189b/release.json" data-page="research-tool-navigator/search/8b72971b0167bc3d5eee9d4b41b6af2268299e05a7181553abfab5988e8b189b/Explore.html">
+        <div>
+          <span class="role">Research Tool Navigator · Browser preview</span>
+          <h2 id="finder-title">Find a tool for your data</h2>
+          <p>Start with what you have and the result you need. Compare conventional tools, models and agents without uploading files.</p>
+        </div>
+        <div class="start">
+          <a id="open-finder" aria-describedby="finder-status" aria-disabled="true">Search in your browser <span aria-hidden="true">→</span></a>
+          <small id="finder-status" role="status">Checking the catalogue versions…</small>
+          <noscript>Search needs JavaScript. You can browse the three indexes below.</noscript>
+        </div>
+      </section>
+      <script src="assets/search-entry.js" defer></script>
+
       <div id="indexes" role="group" aria-label="Three research indexes">
         <div class="models">
           <a class="card" href="https://michalie.github.io/bio-foundation-models-wiki/">
@@ -351,8 +366,8 @@
               <h2>Biological Foundation Models</h2>
               <p>Pretrained models, platforms, and benchmarks across sequences, structures, molecules, cells, tissue, and multimodal biology.</p>
               <div class="card-foot">
-                <span class="vdate">v2.5.0 · updated 4 Dec 2026</span>
-                <b><span class="count c-bio">601</span> records <span aria-hidden="true">→</span></b>
+                <span class="vdate">v2.6.0 · updated 30 Dec 2026</span>
+                <b><span class="count c-bio">624</span> records <span aria-hidden="true">→</span></b>
               </div>
             </div>
           </a>
@@ -364,8 +379,8 @@
               <h2>Autonomous Science Agents</h2>
               <p>Scientific agents, self-driving laboratories, simulation systems, and evaluation harnesses with explicit autonomy and access labels.</p>
               <div class="card-foot">
-                <span class="vdate">v2.5.2 · updated 18 Dec 2026</span>
-                <b><span class="count c-agent">697</span> records <span aria-hidden="true">→</span></b>
+                <span class="vdate">v2.6.0 · updated 30 Dec 2026</span>
+                <b><span class="count c-agent">741</span> records <span aria-hidden="true">→</span></b>
               </div>
             </div>
           </a>
@@ -377,8 +392,8 @@
               <h2>Coding &amp; Data Agents</h2>
               <p>Compare AI coding and data-analysis tools by data sensitivity, deployment options, capabilities and cost.</p>
               <div class="card-foot">
-                <span class="vdate">v2.5.1 · updated 18 Dec 2026</span>
-                <b><span class="count c-code">80</span> tools <span aria-hidden="true">→</span></b>
+                <span class="vdate">v2.6.0 · updated 30 Dec 2026</span>
+                <b><span class="count c-code">82</span> tools <span aria-hidden="true">→</span></b>
               </div>
             </div>
           </a>
@@ -391,7 +406,7 @@
           <span class="role">Not sure which tool to use?</span>
           <h2 id="navigator-title">Research Tool Navigator</h2>
         </div>
-        <p id="navigator-description">Describe your goal without sharing your data. Your coding agent can search all three indexes and beyond, then explain which tools fit and what each requires.</p>
+        <p id="navigator-description">Search in your browser or ask a coding agent to compare the tools that fit your data and goals.</p>
         <span class="cta" id="navigator-action">Open the guide <span aria-hidden="true">→</span></span>
       </a>
 

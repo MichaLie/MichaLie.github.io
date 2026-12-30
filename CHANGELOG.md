@@ -2,6 +2,19 @@
 
 All notable public changes to this collection are documented here.
 
+## 2.8.0 — 2026-12-30
+
+- Added browser search across the three catalogues and the Navigator's
+  collection of conventional tools and reference entries. The search runs
+  in the browser. The guide links to the matching download.
+- Updated the three catalogues to v2.6.0. Biological Foundation Models
+  now lists 624 records, Autonomous Science Agents 741 and Coding & Data
+  Agents 82. The total rose from 1,378 to 1,447. The 137 models under review
+  and seven retired agent IDs are excluded.
+- Updated the catalogue links, cards, checksums, machine-readable metadata
+  and sitemap. The [local preparation notes](evidence/LOCAL_REFRESH_2026-12-30.md)
+  describe the checks before release.
+
 ## 2.7.1 — 2026-12-18
 
 - Synchronized the Coding & Data Agents `v2.5.1` (2026-12-18) and Autonomous
