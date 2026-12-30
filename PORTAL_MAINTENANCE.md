@@ -49,3 +49,7 @@ FAIR validation is evidence about metadata and access, not certification of scie
 ## Publication boundary
 
 Validation does not publish anything. Pushes, merges, Pages changes, tags, releases, DOI actions, and public announcements require explicit human authorization after the complete candidate has been reviewed. A fork must replace identity, publisher, licence, and provenance claims with values it is authorized to make.
+
+## Navigator updates
+
+For search-only changes, keep the child catalogue lock unchanged when the three distributions are identical. In a staging checkout use the matching Navigator packager as described in its `docs/MAINTENANCE.md`. Validate the browser digest in the link, the guide, release metadata and the ZIP against that same candidate. Confirm the local agent folder and offline kit agree and the three starter prompts match. Recheck both user paths before approving a release. Keep versioned browser folders available for previous links. Publish the Portal last, only with approval.

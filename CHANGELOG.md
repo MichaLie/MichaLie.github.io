@@ -2,6 +2,12 @@
 
 All notable public changes to this collection are documented here.
 
+## 2026-12-30 — Search update
+
+- Updated the browser search and the Navigator guide together. The agent
+  prompt now uses the same saved catalogue as the browser. The search
+  keeps hardware and coding constraints separate from the task.
+
 ## 2.8.0 — 2026-12-30
 
 - Added browser search across the three catalogues and the Navigator's
